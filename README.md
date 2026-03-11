@@ -1,20 +1,19 @@
 # Reto Semana 1: Calculadora de Sumas (ETL)
 
 ## Descripción del Proyecto
-Este programa lee líneas de texto con datos "sucios", los limpia eliminando caracteres inválidos y espacios extra, trunca los decimales y calcula la suma total por línea. 
+Este programa lee líneas de texto con datos "sucios", los limpia eliminando caracteres inválidos y espacios extra, trunca los decimales a enteros y calcula la suma total por línea. Funciona como un pipeline de datos básico.
 
 ## Instrucciones de Uso
-Para ejecutar este programa con el archivo de prueba, abre la terminal y ejecuta:
-`python main.py < tests/prueba.txt`
+Para ejecutar este programa con el archivo de prueba desde Windows (PowerShell), abre la terminal y ejecuta:
+`Get-Content tests/prueba.txt | python main.py`
 
 ## Ejemplo de Entrada y Salida
-**Si entra esto:**
-1a2,3b,4
- 5 , 10 , 15
+**Entrada:**
+`1a2,3b,4`
 
-**El programa imprime:**
-19
-30
+**Salida:**
+`19`
 
 ## Autor
-* [Heber Neftali Lozano Lopez - 3AM1] - Escuela Superior de Computo IPN
+* [Lozano Lopez Heber Neftali - 3AM1 PCD] Escuela Superior de Computo - IPN
+Proyecto Finalizado con Exito
